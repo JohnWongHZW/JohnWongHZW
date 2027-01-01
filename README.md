@@ -25,7 +25,7 @@
 - 🤖 **AI 辅助开发 / AI-Assisted Developer**：Vibe Coding 实践者，擅长借助 AI 快速验证想法与构建实用小工具（*Turning ideas into working software with AI*）。
 - 🛠️ **主要方向 / Focus Areas**：Minecraft 工具与资源包 · QQBot / OneBot / AstrBot 插件 · Android LSPosed 模块 · Windows 原生桌宠与 AIGC 创作。
 - 🎬 **视频与社区 / Videos & Community**：部分视频作品发布于 **[Bilibili · 六角恐龙社](https://space.bilibili.com/9888184)**，个人空间在 **[我的 B 站](https://space.bilibili.com/416599919)**。
-- 💡 **座右铭 / Motto**：**「逸一时，误一世——114，514」** —— *Stay curious, keep building, and ship what you start.*
+- 💡 **座右铭 / Motto**：**「逸一时，误一世——114，514？」** —— *Stay curious, keep building, and ship what you start.*
 
 <br clear="right" />
 
